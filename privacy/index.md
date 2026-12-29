@@ -27,6 +27,7 @@ We have not appointed a data protection officer.
 - You play as a guest. You need no email address and no password.
 - We store your game progress, your display name and your leaderboard scores, so that leaderboards work and your progress survives a new phone.
 - Gameplay statistics are only collected if you agree. You can change your answer at any time in the settings.
+- If the game crashes or has an error, it sends us a technical report, so that we can fix it. It doesn't contain your display name.
 - There is no advertising. We don't track you across other apps or websites, we don't use your device's advertising ID, and we don't sell your data.
 - You can delete your account and its data in the game: Settings > DELETE ACCOUNT.
 
@@ -74,6 +75,14 @@ We use this data to find levels that are too hard, items that are too strong or 
 
 Legal basis: your consent, Art. 6(1)(a) GDPR. You can withdraw it at any time with effect for the future: Settings > SHARE DATA. When you turn it off, the game also asks Unity to delete the statistics collected so far, and Unity deletes them within 30 days. If you are under 16, please ask a parent before you agree.
 
+## 6a. Crash and error reports
+
+The game uses Unity Diagnostics (section 9) to find crashes and errors. It sends technical data: a random installation ID, device model, processor, graphics chip and memory, operating system, screen size, app and engine version, start and length of a session, frame rate and memory use, and, when something goes wrong, the place in the program and the last technical log entries. Session data is also sent when nothing goes wrong, so that we can see how often problems happen. The reports don't contain your display name.
+
+We use this data only to find and fix errors, not for advertising. Unity deletes it after 90 days.
+
+Legal basis: Art. 6(1)(f) GDPR. Our legitimate interest is a game that runs reliably and securely. You can object at any time (section 13).
+
 ## 7. Purchases
 
 Ricochet Club is free to play. One in-app purchase, "Full game", unlocks every club. You buy it through Google Play or the Apple App Store. Payment is handled entirely by Google or Apple; we never see your payment details. The store only tells the game that the purchase went through, and the game stores this on your device. RESTORE PURCHASES in the settings asks the store again.
@@ -82,13 +91,13 @@ Legal basis: Art. 6(1)(b) GDPR.
 
 ## 8. Data stored on your device
 
-The game stores on your device: your settings (sound, vibration, screen shake, language), your answer about gameplay data, a copy of your progress, your current run, scores waiting to be sent, whether you bought the full game, and the sign-in token of your guest account.
+The game stores on your device: your settings (sound, vibration, screen shake, language), your answer about gameplay data, a copy of your progress, your current run, scores waiting to be sent, whether you bought the full game, a random installation ID, and the sign-in token of your guest account.
 
 This storage is strictly necessary for the game you asked for (§ 25(2) no. 2 TDDDG). It stays on your device until you delete the game or its data.
 
 ## 9. Service providers
 
-**Unity.** Guest account, saved progress, leaderboards, server checks, the game's live settings and, with your consent, gameplay statistics run on Unity Gaming Services. Provider: Unity Technologies SF, 30 3rd Street, San Francisco, CA 94103, USA. Unity processes the data on our behalf under its data processing terms. Data may be processed in the USA. Transfers rely on the European Commission's standard contractual clauses (Art. 46(2)(c) GDPR), which are part of Unity's data processing terms. Unity's privacy policy: <https://unity.com/legal/privacy-policy>
+**Unity.** Guest account, saved progress, leaderboards, server checks, the game's live settings, crash and error reports and, with your consent, gameplay statistics run on Unity Gaming Services. Provider: Unity Technologies SF, 30 3rd Street, San Francisco, CA 94103, USA. Unity processes the data on our behalf under its data processing terms. Data may be processed in the USA. Transfers rely on the European Commission's standard contractual clauses (Art. 46(2)(c) GDPR), which are part of Unity's data processing terms. Unity's privacy policy: <https://unity.com/legal/privacy-policy>
 
 **Google** (Android): Google Play Games for the optional sign-in, and Google Play for downloads and purchases. Provider: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Google processes this data under its own privacy policy: <https://policies.google.com/privacy>
 
@@ -102,7 +111,6 @@ We don't share your data with anyone else, unless we are legally obliged to.
 
 - no advertising and no ad networks
 - no tracking across apps or websites, no advertising ID (Android advertising ID or Apple IDFA)
-- no crash reporting service
 - no chat or messages between players; other players only see your display name and scores
 - no access to camera, microphone, photos, contacts or location
 
@@ -112,12 +120,13 @@ We don't share your data with anyone else, unless we are legally obliged to.
 - Daily Drop records: 7 days
 - Daily leaderboards: each weekday has its own board, which is emptied every week
 - gameplay statistics: individual events for 13 months, then Unity deletes them automatically; summaries and your statistics profile until you withdraw your consent or delete your account, then within 30 days
+- crash and error reports: 90 days
 - emails to us: as long as needed to answer, unless the law requires us to keep them longer
 - data on your device: until you delete the game or its data
 
 ## 12. Deleting your account
 
-Settings > DELETE ACCOUNT, then tap again to confirm. This deletes your saved progress, your leaderboard entries and your account, asks Unity to delete your statistics, and resets the game on your device. A purchase of the full game stays with your Google or Apple account and can be restored. Without the app, write to studio01097@gmail.com. Details: <https://flxwld.github.io/ricochetclub-legal/delete-account/>
+Settings > DELETE ACCOUNT, then tap again to confirm. This deletes your saved progress, your leaderboard entries and your account, asks Unity to delete your statistics, and resets the game on your device. A purchase of the full game stays with your Google or Apple account and can be restored. Crash and error reports are stored under the installation ID, not under your account, and are deleted after 90 days. Without the app, write to studio01097@gmail.com. Details: <https://flxwld.github.io/ricochetclub-legal/delete-account/>
 
 ## 13. Your rights
 

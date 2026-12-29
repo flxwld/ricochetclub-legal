@@ -27,6 +27,7 @@ Ein Datenschutzbeauftragter ist nicht bestellt.
 - Du spielst als Gast. Du brauchst keine E-Mail-Adresse und kein Passwort.
 - Wir speichern deinen Spielfortschritt, deinen Anzeigenamen und deine Bestenlisten-Punkte, damit die Bestenlisten funktionieren und dein Fortschritt ein neues Handy übersteht.
 - Spielstatistiken erfassen wir nur, wenn du zustimmst. Du kannst deine Antwort jederzeit in den Einstellungen ändern.
+- Wenn das Spiel abstürzt oder ein Fehler auftritt, sendet es uns einen technischen Bericht, damit wir den Fehler beheben können. Dein Anzeigename steht nicht darin.
 - Es gibt keine Werbung. Wir verfolgen dich nicht über andere Apps oder Websites, nutzen keine Werbe-ID deines Geräts und verkaufen keine Daten.
 - Du kannst dein Konto mit allen Daten im Spiel löschen: Einstellungen > KONTO LÖSCHEN.
 
@@ -74,6 +75,14 @@ Wir nutzen diese Daten, um zu schwere Level, zu starke oder zu schwache Items un
 
 Rechtsgrundlage ist deine Einwilligung, Art. 6 Abs. 1 lit. a DSGVO, für den Zugriff auf dein Gerät zusätzlich § 25 Abs. 1 TDDDG. Du kannst sie jederzeit mit Wirkung für die Zukunft widerrufen: Einstellungen > DATEN TEILEN. Beim Ausschalten bittet das Spiel Unity außerdem, die bisher gesammelten Statistiken zu löschen; Unity löscht sie innerhalb von 30 Tagen. Bist du unter 16, frag bitte deine Eltern, bevor du zustimmst.
 
+## 6a. Absturz- und Fehlerberichte
+
+Das Spiel nutzt Unity Diagnostics (Abschnitt 9), um Abstürze und Fehler zu finden. Dabei werden technische Daten gesendet: eine zufällige Installations-ID, Gerätemodell, Prozessor, Grafikchip und Speicher, Betriebssystem, Bildschirmgröße, App- und Engine-Version, Beginn und Dauer einer Sitzung, Bildrate und Speichernutzung sowie bei einem Problem die Stelle im Programm und die letzten technischen Protokolleinträge. Sitzungsdaten werden auch gesendet, wenn kein Fehler auftritt, damit wir erkennen, wie häufig Probleme sind. Dein Anzeigename steht nicht in den Berichten.
+
+Wir nutzen diese Daten nur, um Fehler zu finden und zu beheben, nicht für Werbung. Unity löscht sie nach 90 Tagen.
+
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt in einem stabil und sicher laufenden Spiel. Du kannst jederzeit widersprechen (Abschnitt 15).
+
 ## 7. Käufe
 
 Ricochet Club ist kostenlos spielbar. Ein In-App-Kauf, „Volles Spiel“, schaltet alle Clubs frei. Du kaufst ihn über Google Play oder den Apple App Store. Die Zahlung wickeln Google bzw. Apple vollständig ab; deine Zahlungsdaten sehen wir nie. Der Store teilt dem Spiel nur mit, dass der Kauf geklappt hat, und das Spiel speichert das auf deinem Gerät. KÄUFE WIEDERHERSTELLEN in den Einstellungen fragt den Store erneut.
@@ -82,13 +91,13 @@ Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO.
 
 ## 8. Auf deinem Gerät gespeicherte Daten
 
-Das Spiel speichert auf deinem Gerät: deine Einstellungen (Töne, Vibration, Wackeln, Sprache), deine Antwort zu den Spieldaten, eine Kopie deines Fortschritts, deinen laufenden Lauf, noch nicht gesendete Punktzahlen, ob du das volle Spiel gekauft hast, und das Anmelde-Token deines Gastkontos.
+Das Spiel speichert auf deinem Gerät: deine Einstellungen (Töne, Vibration, Wackeln, Sprache), deine Antwort zu den Spieldaten, eine Kopie deines Fortschritts, deinen laufenden Lauf, noch nicht gesendete Punktzahlen, ob du das volle Spiel gekauft hast, eine zufällige Installations-ID und das Anmelde-Token deines Gastkontos.
 
 Diese Speicherung ist für das von dir gewünschte Spiel unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Die Daten bleiben auf deinem Gerät, bis du das Spiel oder seine Daten löschst.
 
 ## 9. Dienstleister und Empfänger
 
-Unity. Gastkonto, gespeicherter Fortschritt, Bestenlisten, Serverprüfungen, die Live-Einstellungen des Spiels und, mit deiner Einwilligung, die Spielstatistiken laufen über Unity Gaming Services. Anbieter ist die Unity Technologies SF, 30 3rd Street, San Francisco, CA 94103, USA. Unity verarbeitet die Daten in unserem Auftrag auf Grundlage seiner Auftragsverarbeitungsbedingungen. Dabei können Daten in den USA verarbeitet werden. Die Übermittlung stützen wir auf Standardvertragsklauseln der Europäischen Kommission (Art. 46 Abs. 2 lit. c DSGVO), die Bestandteil der Auftragsverarbeitungsbedingungen von Unity sind. Datenschutzerklärung von Unity: <https://unity.com/legal/privacy-policy>
+Unity. Gastkonto, gespeicherter Fortschritt, Bestenlisten, Serverprüfungen, die Live-Einstellungen des Spiels, die Absturz- und Fehlerberichte und, mit deiner Einwilligung, die Spielstatistiken laufen über Unity Gaming Services. Anbieter ist die Unity Technologies SF, 30 3rd Street, San Francisco, CA 94103, USA. Unity verarbeitet die Daten in unserem Auftrag auf Grundlage seiner Auftragsverarbeitungsbedingungen. Dabei können Daten in den USA verarbeitet werden. Die Übermittlung stützen wir auf Standardvertragsklauseln der Europäischen Kommission (Art. 46 Abs. 2 lit. c DSGVO), die Bestandteil der Auftragsverarbeitungsbedingungen von Unity sind. Datenschutzerklärung von Unity: <https://unity.com/legal/privacy-policy>
 
 Google (Android). Google Play Games für die freiwillige Anmeldung sowie Google Play für Download und Käufe. Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Google verarbeitet diese Daten in eigener Verantwortung: <https://policies.google.com/privacy>
 
@@ -108,7 +117,6 @@ Darüber hinaus geben wir keine personenbezogenen Daten weiter.
 
 - keine Werbung und keine Werbenetzwerke
 - kein Tracking über Apps oder Websites hinweg, keine Werbe-ID (Android-Werbe-ID oder Apple-IDFA)
-- kein Dienst für Absturzberichte
 - kein Chat und keine Nachrichten zwischen Spielern; andere Spieler sehen nur deinen Anzeigenamen und deine Punktzahlen
 - kein Zugriff auf Kamera, Mikrofon, Fotos, Kontakte oder Standort
 
@@ -126,12 +134,13 @@ Wenn du uns schreibst, verarbeiten wir deine E-Mail-Adresse, deinen Namen, sowei
 - Daily-Drop-Einträge: 7 Tage
 - Daily-Bestenlisten: jeder Wochentag hat eine eigene Liste, die wöchentlich geleert wird
 - Spielstatistiken: einzelne Ereignisse 13 Monate, dann löscht Unity sie automatisch; Zusammenfassungen und dein Statistikprofil bis zum Widerruf deiner Einwilligung oder zur Löschung deines Kontos, danach innerhalb von 30 Tagen
+- Absturz- und Fehlerberichte: 90 Tage
 - E-Mail-Anfragen: so lange, wie es für die Bearbeitung nötig ist, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen
 - Daten auf deinem Gerät: bis du das Spiel oder seine Daten löschst
 
 ## 14. Löschung des Kontos
 
-Einstellungen > KONTO LÖSCHEN, dann zur Bestätigung noch einmal tippen. Damit löschen wir deinen gespeicherten Fortschritt, deine Einträge in den Bestenlisten und dein Konto, bitten Unity um Löschung deiner Statistiken und setzen das Spiel auf deinem Gerät zurück. Ein Kauf des vollen Spiels bleibt mit deinem Google- bzw. Apple-Konto verknüpft und lässt sich wiederherstellen. Ohne App schreib uns an studio01097@gmail.com. Einzelheiten: <https://flxwld.github.io/ricochetclub-legal/konto-loeschen/>
+Einstellungen > KONTO LÖSCHEN, dann zur Bestätigung noch einmal tippen. Damit löschen wir deinen gespeicherten Fortschritt, deine Einträge in den Bestenlisten und dein Konto, bitten Unity um Löschung deiner Statistiken und setzen das Spiel auf deinem Gerät zurück. Ein Kauf des vollen Spiels bleibt mit deinem Google- bzw. Apple-Konto verknüpft und lässt sich wiederherstellen. Absturz- und Fehlerberichte werden unter der Installations-ID gespeichert, nicht unter deinem Konto, und nach 90 Tagen gelöscht. Ohne App schreib uns an studio01097@gmail.com. Einzelheiten: <https://flxwld.github.io/ricochetclub-legal/konto-loeschen/>
 
 ## 15. Deine Rechte
 
