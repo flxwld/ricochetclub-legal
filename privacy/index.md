@@ -36,6 +36,8 @@ When you start the game for the first time, it creates a guest account for you a
 
 On Android you can also sign in with Google Play Games, either after the tutorial or in the settings. Google then confirms your Google Play Games player ID to us, and we link it to your guest account. This lets you restore your progress after reinstalling the game or on a new phone. We don't receive your email address or your Google password. You can log off in the settings at any time; the game then continues with a new guest account on this device.
 
+On iOS you can connect your guest account to Apple Game Center. If your device is signed in to Game Center, the game does this automatically when it starts; otherwise you can sign in after the tutorial or in the settings. Apple then confirms your Game Center player ID for our games to us, and we link it to your guest account. This lets you restore your progress after reinstalling the game or on a new device. We don't receive the email address or the password of your Apple account. You can log off in the settings at any time; the game then continues with a new guest account on this device.
+
 Legal basis: Art. 6(1)(b) GDPR, because the account is needed to provide the game and its online features.
 
 ## 4. Display name and leaderboards
@@ -90,7 +92,7 @@ This storage is strictly necessary for the game you asked for (§ 25(2) no. 2 TD
 
 **Google** (Android): Google Play Games for the optional sign-in, and Google Play for downloads and purchases. Provider: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Google processes this data under its own privacy policy: <https://policies.google.com/privacy>
 
-**Apple** (iOS): App Store for downloads and purchases. Provider: Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Ireland. Apple processes this data under its own privacy policy: <https://www.apple.com/legal/privacy/>
+**Apple** (iOS): Game Center for the sign-in, and the App Store for downloads and purchases. Provider: Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Ireland. Apple processes this data under its own privacy policy: <https://www.apple.com/legal/privacy/>
 
 **GitHub** (these web pages): this privacy policy and the other legal pages are hosted on GitHub Pages. Provider: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you open them, GitHub processes your IP address and technical request data to deliver the pages securely; this can happen in the USA. Legal basis: Art. 6(1)(f) GDPR, our legitimate interest in providing these pages. GitHub's privacy statement: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>
 

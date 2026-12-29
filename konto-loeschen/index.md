@@ -22,11 +22,11 @@ Dein Konto wird sofort gelöscht, und das Spiel startet neu wie nach einer frisc
 
 ## Löschung per E-Mail
 
-Wenn du die App nicht mehr hast, schreib eine E-Mail an studio01097@gmail.com. Nenne bitte deinen Anzeigenamen (mit der Nummer, z. B. „LuckyOtter42#1234“), ob du unter Android oder iOS gespielt hast, und, falls verbunden, dass dein Konto mit Google Play Games verknüpft war. Können wir dein Konto damit nicht eindeutig zuordnen, fragen wir nach. Wir bearbeiten deine Anfrage unverzüglich, spätestens innerhalb eines Monats.
+Wenn du die App nicht mehr hast, schreib eine E-Mail an studio01097@gmail.com. Nenne bitte deinen Anzeigenamen (mit der Nummer, z. B. „LuckyOtter42#1234“), ob du unter Android oder iOS gespielt hast, und, falls verbunden, dass dein Konto mit Google Play Games oder Game Center verknüpft war. Können wir dein Konto damit nicht eindeutig zuordnen, fragen wir nach. Wir bearbeiten deine Anfrage unverzüglich, spätestens innerhalb eines Monats.
 
 ## Was gelöscht wird
 
-- dein Gastkonto bei Unity (Spieler-ID und Anmeldung) und die Verknüpfung mit Google Play Games
+- dein Gastkonto bei Unity (Spieler-ID und Anmeldung) und die Verknüpfung mit Google Play Games bzw. Game Center
 - dein Anzeigename
 - dein online gespeicherter Fortschritt: Medaillen, Erfolge, Freischaltungen, Set-Stufen, Tutorial- und Lektionsstand, Daily-Drop-Einträge
 - deine Einträge in allen Bestenlisten

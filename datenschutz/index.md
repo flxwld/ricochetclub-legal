@@ -36,6 +36,8 @@ Beim ersten Start legt das Spiel automatisch ein Gastkonto für dich an. Dafür 
 
 Unter Android kannst du dich zusätzlich mit Google Play Games anmelden, nach dem Tutorial oder in den Einstellungen. Google bestätigt uns dann deine Google-Play-Games-Spieler-ID, und wir verknüpfen sie mit deinem Gastkonto. So bekommst du deinen Fortschritt nach einer Neuinstallation oder auf einem neuen Handy zurück. Deine E-Mail-Adresse und dein Google-Passwort erhalten wir nicht. In den Einstellungen kannst du dich jederzeit abmelden; das Spiel läuft dann auf diesem Gerät mit einem neuen Gastkonto weiter.
 
+Unter iOS kannst du dein Gastkonto mit Apple Game Center verbinden. Ist dein Gerät bei Game Center angemeldet, macht das Spiel das beim Start automatisch; sonst kannst du dich nach dem Tutorial oder in den Einstellungen anmelden. Apple bestätigt uns dann deine Game-Center-Spieler-ID für unsere Spiele, und wir verknüpfen sie mit deinem Gastkonto. So bekommst du deinen Fortschritt nach einer Neuinstallation oder auf einem neuen Gerät zurück. Die E-Mail-Adresse und das Passwort deines Apple-Kontos erhalten wir nicht. In den Einstellungen kannst du dich jederzeit abmelden; das Spiel läuft dann auf diesem Gerät mit einem neuen Gastkonto weiter.
+
 Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, da das Konto für die Bereitstellung des Spiels und seiner Online-Funktionen erforderlich ist.
 
 ## 4. Anzeigename und Bestenlisten
@@ -90,7 +92,7 @@ Unity. Gastkonto, gespeicherter Fortschritt, Bestenlisten, Serverprüfungen, die
 
 Google (Android). Google Play Games für die freiwillige Anmeldung sowie Google Play für Download und Käufe. Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Google verarbeitet diese Daten in eigener Verantwortung: <https://policies.google.com/privacy>
 
-Apple (iOS). App Store für Download und Käufe. Anbieter ist die Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irland. Apple verarbeitet diese Daten in eigener Verantwortung: <https://www.apple.com/de/legal/privacy/>
+Apple (iOS). Game Center für die Anmeldung sowie der App Store für Download und Käufe. Anbieter ist die Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irland. Apple verarbeitet diese Daten in eigener Verantwortung: <https://www.apple.com/de/legal/privacy/>
 
 GitHub (diese Webseiten). Diese Datenschutzerklärung und die übrigen Rechtsseiten liegen bei GitHub Pages. Anbieter ist die GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf verarbeitet GitHub deine IP-Adresse und technische Daten der Anfrage, um die Seiten sicher auszuliefern; das kann in den USA geschehen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in der Bereitstellung dieser Seiten. Datenschutzerklärung von GitHub: <https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement>
 
@@ -112,7 +114,7 @@ Darüber hinaus geben wir keine personenbezogenen Daten weiter.
 
 ## 11. Geräteberechtigungen
 
-Das Spiel nutzt unter Android Internet- und Netzwerkzugriff, Vibration (abschaltbar in den Einstellungen) und die Abrechnung über Google Play. Unter iOS nutzt es Internetzugriff und Käufe über den App Store. Weitere Berechtigungen fragt es nicht ab.
+Das Spiel nutzt unter Android Internet- und Netzwerkzugriff, Vibration (abschaltbar in den Einstellungen) und die Abrechnung über Google Play. Unter iOS nutzt es Internetzugriff, Game Center und Käufe über den App Store. Weitere Berechtigungen fragt es nicht ab.
 
 ## 12. Kontaktaufnahme per E-Mail
 

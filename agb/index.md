@@ -35,7 +35,7 @@ Käufe schließt du über Google Play bzw. den App Store ab, die auch die Zahlun
 
 ## 5. Konto und Online-Funktionen
 
-5.1 Das Spiel legt automatisch ein Gastkonto an. Unter Android kannst du es mit Google Play Games verknüpfen.
+5.1 Das Spiel legt automatisch ein Gastkonto an. Unter Android kannst du es mit Google Play Games verknüpfen, unter iOS mit Game Center.
 
 5.2 Bestenlisten, Daily Drop und die Online-Sicherung setzen eine Internetverbindung voraus. Einen Anspruch auf ständige Verfügbarkeit gibt es nicht.
 

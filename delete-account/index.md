@@ -22,11 +22,11 @@ Your account is deleted right away, and the game restarts like a fresh install. 
 
 ## Delete your account by email
 
-If you no longer have the app, write to studio01097@gmail.com. Please include your display name with its number (for example "LuckyOtter42#1234"), whether you played on Android or iOS, and whether your account was linked to Google Play Games. If we can't identify your account from this, we will ask. We handle your request without delay, within one month at the latest.
+If you no longer have the app, write to studio01097@gmail.com. Please include your display name with its number (for example "LuckyOtter42#1234"), whether you played on Android or iOS, and whether your account was linked to Google Play Games or Game Center. If we can't identify your account from this, we will ask. We handle your request without delay, within one month at the latest.
 
 ## What is deleted
 
-- your guest account at Unity (player ID and sign-in) and its link to Google Play Games
+- your guest account at Unity (player ID and sign-in) and its link to Google Play Games or Game Center
 - your display name
 - your progress saved online: medals, achievements, unlocks, set levels, tutorial and lesson progress, Daily Drop records
 - your entries on all leaderboards
