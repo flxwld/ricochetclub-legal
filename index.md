@@ -32,5 +32,3 @@ Got a question, found a bug or have an idea? Write to studio01097@gmail.com. Ple
 ## Rechtliches / Legal
 
 [Impressum](/ricochetclub-legal/impressum/) · [Datenschutz](/ricochetclub-legal/datenschutz/) · [Privacy Policy](/ricochetclub-legal/privacy/) · [Nutzungsbedingungen](/ricochetclub-legal/agb/)
-
-[Impressum](/ricochetclub-legal/impressum/) · [Datenschutz](/ricochetclub-legal/datenschutz/) · [Privacy Policy](/ricochetclub-legal/privacy/) · [Nutzungsbedingungen](/ricochetclub-legal/agb/) · [Support](/ricochetclub-legal/)
